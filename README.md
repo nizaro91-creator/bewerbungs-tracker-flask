@@ -4,17 +4,17 @@ A simple and professional web application to manage job applications.
 
 ---
 
-##  Features
+## Features
 
-*  Add new applications
-*  Edit existing applications
-*  Delete applications
-*  Data stored using SQLite
-*  Clean and modern UI
+* Add new applications
+* Edit existing applications
+* Delete applications
+* Data stored using SQLite
+* Clean and modern UI
 
 ---
 
-##  Technologies
+## Technologies
 
 * Python (Flask)
 * SQLite
@@ -28,10 +28,11 @@ A simple and professional web application to manage job applications.
 
 ---
 
-##  How to Run
+## How to Run
 
 ```bash
 pip install flask
+//
 python app.py
 ```
 
@@ -43,7 +44,7 @@ http://127.0.0.1:5000/
 
 ---
 
-##  Purpose
+## Purpose
 
 This project was built as part of my learning journey in software development and demonstrates CRUD functionality using Flask.
 
